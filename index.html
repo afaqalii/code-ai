@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swarm Intelligence Simulator</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="logo">Swarm Intelligence Simulator</div>
+    <div class="subtitle">Emergent behavior from simple local rules</div>
+  </div>
+  <div class="mode-tabs">
+    <button class="tab active" data-mode="boids">Boids Flocking</button>
+    <button class="tab" data-mode="ants">Ant Colony</button>
+    <button class="tab" data-mode="pso">Particle Swarm</button>
+    <button class="tab" data-mode="fireflies">Firefly Sync</button>
+  </div>
+</header>
+
+<div class="main">
+  <div class="sidebar" id="sidebar"></div>
+  <div class="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-text" id="footer-text"></div>
+  <div class="fps-badge" id="fps-badge">-- FPS</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
